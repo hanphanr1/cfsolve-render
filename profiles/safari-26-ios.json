@@ -229,12 +229,16 @@
     "checkbox": {
       "x": 9,
       "y": 20.5,
-      "width": 168.125,
+      "width": 183.796875,
       "height": 24
     },
     "ready_delay_ms": 1000,
     "device_pixel_ratio": 2,
-    "touch": true
+    "touch": true,
+    "click": {
+      "x": 16.0,
+      "y": 13.5
+    }
   },
   "resource_timing": {
     "phases": {
